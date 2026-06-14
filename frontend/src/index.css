@@ -1,0 +1,71 @@
+/* ═══════════════════════════════════════════════════
+   TradePulse · Design System
+   Aesthetic: Editorial × Boutique × Warm Refinement
+   Typography: Cormorant Garamond (display) + Work Sans (body)
+   ═══════════════════════════════════════════════════ */
+
+:root {
+  /* ── Palette · Warm Earth + Stone ── */
+  --bg-root: #F9F7F3;
+  --bg-surface: #F3F0EA;
+  --bg-card: #FEFDFB;
+  --bg-float: #FFFFFF;
+
+  --ink-primary: #2C2826;
+  --ink-secondary: #6B6560;
+  --ink-muted: #9C9590;
+  --ink-faint: #C4BFB9;
+
+  --accent-rose: #C2876F;
+  --accent-rose-dim: #A96E58;
+  --accent-rose-wash: #F7EFEB;
+  --accent-rose-line: #E8D2C8;
+
+  --accent-sage: #879E8A;
+  --accent-sage-dim: #6F8572;
+  --accent-sage-wash: #EDF2EE;
+  --accent-sage-line: #CDD8CF;
+
+  --accent-amber: #C49A4C;
+  --accent-amber-wash: #FCF6EC;
+  --accent-amber-line: #E8D5B0;
+
+  --accent-slate: #8A8D93;
+  --accent-slate-wash: #F4F3F5;
+
+  --line-subtle: #E6E1DA;
+  --line-medium: #D5CFC6;
+
+  --shadow-card: 0 1px 2px rgba(44,40,38,0.04), 0 4px 16px rgba(44,40,38,0.03);
+  --shadow-float: 0 2px 4px rgba(44,40,38,0.04), 0 8px 30px rgba(44,40,38,0.06);
+  --shadow-glow: 0 0 0 1px rgba(194,135,111,0.08), 0 4px 20px rgba(194,135,111,0.10);
+
+  /* ── Typography ── */
+  --font-display: 'Cormorant Garamond', 'Noto Serif SC', Georgia, serif;
+  --font-body: 'Work Sans', 'Noto Sans SC', -apple-system, sans-serif;
+
+  /* ── Geometry ── */
+  --radius-card: 4px;
+  --radius-btn: 3px;
+  --radius-input: 3px;
+  --radius-tag: 2px;
+}
+
+/* ═══════════════════════════════════════════════════
+   Reset
+   ═══════════════════════════════════════════════════ */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--font-body);
+  font-size: 14.5px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--ink-primary);
+  background: var(--bg-root);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root { width: 100%; min-height: 100vh; }
